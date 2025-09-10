@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelatin Sourcing Intelligence Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <h1>Gelatin Market Sourcing Intelligence</h1>
+            <p class="header-subtitle">Strategic sourcing analysis for procurement teams</p>
+        </header>
+
+        <!-- Key Metrics -->
+        <section class="metrics-overview">
+            <div class="metric-card primary">
+                <div class="metric-value">$2.21B</div>
+                <div class="metric-label">Total Market Size</div>
+                <div class="metric-detail">2024 Global Value</div>
+            </div>
+            <div class="metric-card highlight">
+                <div class="metric-value">$467M</div>
+                <div class="metric-label">Pharmaceutical Opportunity</div>
+                <div class="metric-detail">21.4% of total market</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">54.2%</div>
+                <div class="metric-label">Top 3 Concentration</div>
+                <div class="metric-detail">Market leaders share</div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-value">$6.58</div>
+                <div class="metric-label">Average Price</div>
+                <div class="metric-detail">per kg globally</div>
+            </div>
+        </section>
+
+        <!-- Main Dashboard Grid -->
+        <div class="dashboard-grid">
+            <!-- Export Analysis -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>Export Analysis</h2>
+                    <p>Top sourcing regions by volume & pricing</p>
+                </div>
+                <div class="chart-container" style="position: relative; height: 320px;">
+                    <canvas id="exportChart"></canvas>
+                </div>
+                <div class="export-insights">
+                    <div class="insight-box">
+                        <span class="country-flag">🇧🇷</span>
+                        <span class="insight-text">Brazil: Largest volume (49.98k tonnes) with competitive pricing ($6.34/kg)</span>
+                    </div>
+                    <div class="insight-box">
+                        <span class="country-flag">🇨🇳</span>
+                        <span class="insight-text">China: Cost-effective option (41.71k tonnes at $5.87/kg)</span>
+                    </div>
+                    <div class="insight-box">
+                        <span class="country-flag">🇩🇪</span>
+                        <span class="insight-text">Germany: Premium quality supplier ($8.35/kg)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Market Concentration -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>Market Concentration</h2>
+                    <p>Supplier landscape & competition</p>
+                </div>
+                <div class="chart-container" style="position: relative; height: 320px;">
+                    <canvas id="marketShareChart"></canvas>
+                </div>
+                <div class="concentration-note">
+                    <div class="note-item">
+                        <strong>Darling Ingredients:</strong> 28.34% market leader
+                    </div>
+                    <div class="note-item">
+                        <strong>GELITA Group:</strong> 15.82% premium supplier
+                    </div>
+                    <div class="note-item">
+                        <strong>Market fragmentation:</strong> 45.7% in smaller players
+                    </div>
+                </div>
+            </div>
+
+            <!-- Supplier Capacity -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h2>Supplier Capacity Analysis</h2>
+                    <p>Individual supplier production capabilities</p>
+                </div>
+                <div class="chart-container" style="position: relative; height: 320px;">
+                    <canvas id="supplierChart"></canvas>
+                </div>
+                <div class="capacity-summary">
+                    <div class="summary-item">
+                        <strong>Largest:</strong> Rousselot (78.2k tonnes)
+                    </div>
+                    <div class="summary-item">
+                        <strong>Geographic spread:</strong> Brazil, Germany, Belgium lead
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section -->
+        <div class="bottom-section">
+            <!-- Application Segments -->
+            <div class="panel applications-panel">
+                <div class="panel-header">
+                    <h2>Application Breakdown</h2>
+                    <p>Market demand by end-use segments</p>
+                </div>
+                <div class="applications-grid">
+                    <div class="app-item primary">
+                        <div class="app-percentage">34.4%</div>
+                        <div class="app-name">Food & Beverages</div>
+                        <div class="app-volume">157.09k tonnes</div>
+                    </div>
+                    <div class="app-item secondary">
+                        <div class="app-percentage">23.7%</div>
+                        <div class="app-name">Nutraceuticals</div>
+                        <div class="app-volume">108.37k tonnes</div>
+                    </div>
+                    <div class="app-item highlight">
+                        <div class="app-percentage">21.4%</div>
+                        <div class="app-name">Pharmaceuticals</div>
+                        <div class="app-volume">97.72k tonnes</div>
+                    </div>
+                    <div class="app-item">
+                        <div class="app-percentage">11.6%</div>
+                        <div class="app-name">Photography</div>
+                        <div class="app-volume">53.06k tonnes</div>
+                    </div>
+                    <div class="app-item">
+                        <div class="app-percentage">8.9%</div>
+                        <div class="app-name">Others</div>
+                        <div class="app-volume">40.82k tonnes</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Sourcing Insights -->
+            <div class="panel insights-panel">
+                <div class="panel-header">
+                    <h2>Key Sourcing Insights</h2>
+                    <p>Strategic recommendations for procurement</p>
+                </div>
+                <div class="insights-list">
+                    <div class="insight-item">
+                        <div class="insight-icon">🎯</div>
+                        <div class="insight-content">
+                            <strong>Pharmaceutical Focus:</strong> 21.4% market share represents $467M opportunity for high-value applications
+                        </div>
+                    </div>
+                    <div class="insight-item">
+                        <div class="insight-icon">📊</div>
+                        <div class="insight-content">
+                            <strong>Market Concentration:</strong> Top 3 suppliers control 54.2% - consider diversification strategy
+                        </div>
+                    </div>
+                    <div class="insight-item">
+                        <div class="insight-icon">💰</div>
+                        <div class="insight-content">
+                            <strong>Cost Optimization:</strong> China ($5.87/kg) and Belgium ($5.27/kg) offer competitive pricing
+                        </div>
+                    </div>
+                    <div class="insight-item">
+                        <div class="insight-icon">🌍</div>
+                        <div class="insight-content">
+                            <strong>Geographic Diversification:</strong> Brazil leads exports but market fragmentation creates supplier options
+                        </div>
+                    </div>
+                    <div class="insight-item">
+                        <div class="insight-icon">⚡</div>
+                        <div class="insight-content">
+                            <strong>Capacity Analysis:</strong> Rousselot (78.2k) and GELITA (71.2k) dominate production capacity
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
